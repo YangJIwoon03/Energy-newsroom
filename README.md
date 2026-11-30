@@ -12,4 +12,4 @@ Web: Reporting On Power Stations, 통합과학2(2022) 수업자료
 - 기사 작성 후 대기화면(다른 인터뷰 확인, 수합된 기사 확인)
 
 # Website address
-https://script.google.com/a/macros/snu.ac.kr/s/AKfycbxuhPC8ZgqZN_fB2l-mjl4e4Q5eOjs0MqZg_CdDTDgjjy1awI-RtRPwToi362CfwMVBsA/exec
+https://script.google.com/a/macros/snu.ac.kr/s/AKfycbwYPwz16OHppYJBHilpwYh8s3Lhh8mAP4nAyYJNS39mG0-ICOxy-r4FU_zcIbLpLsts/exec
